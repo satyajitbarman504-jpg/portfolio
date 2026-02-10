@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 60px;
+  background: linear-gradient(45deg, black, #1a1a1a);
+}
+
+h1 {
+  color: gold;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #ffd700;
+}
